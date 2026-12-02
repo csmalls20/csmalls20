@@ -1,6 +1,6 @@
-<h1 style = "text-align: center">Christopher Smalls </h1> 
+<h1 align="center">Christopher Smalls </h1> 
 
-<div style = "text-align: center">Aspiring Cybersecurity Professional | CEH & CCT Certified </div>
+<div align="center">Aspiring Cybersecurity Professional | CEH & CCT Certified </div>
 
 ## About Me
 
@@ -9,28 +9,28 @@ A cybersecurity-focused Computer Science graduate with a Master's degree concent
 ## Tools & Technologies
 
 ### Operating Systems
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"></img>
+<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></img>
 
 ### Security Tools
-<img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge">
-<img src="https://img.shields.io/badge/Nessus-00AEEF?style=for-the-badge">
-<img src="https://img.shields.io/badge/Wazuh-4A90E2?style=for-the-badge">
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=Wireshark&logoColor=white">
-<img src="https://img.shields.io/badge/Burp%20Suite-1e394e?style=for-the-badge&logo=burpsuite&logoColor=white">
+<img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge"></img>
+<img src="https://img.shields.io/badge/Nessus-00AEEF?style=for-the-badge"></img>
+<img src="https://img.shields.io/badge/Wazuh-4A90E2?style=for-the-badge"></img>
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=Wireshark&logoColor=white"></img>
+<img src="https://img.shields.io/badge/Burp%20Suite-1e394e?style=for-the-badge&logo=burpsuite&logoColor=white"></img>
 
 ### System Administration
-<img src="https://img.shields.io/badge/Active%20Directory-003366?style=for-the-badge">
-<img src="https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge">
-<img src="https://img.shields.io/badge/DNS-4479A1?style=for-the-badge">
-<img src="https://img.shields.io/badge/Group%20Policy-5C2D91?style=for-the-badge">
-<img src="https://img.shields.io/badge/Virtualization-6A5ACD?style=for-the-badge">
+<img src="https://img.shields.io/badge/Active%20Directory-003366?style=for-the-badge"></img>
+<img src="https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge"></img>
+<img src="https://img.shields.io/badge/DNS-4479A1?style=for-the-badge"></img>
+<img src="https://img.shields.io/badge/Group%20Policy-5C2D91?style=for-the-badge"></img>
+<img src="https://img.shields.io/badge/Virtualization-6A5ACD?style=for-the-badge"></img>
 
 ### Programming & Web Development
-<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/CSS3-663399?style=for-the-badge&logo=css&logoColor=white">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"></img>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"></img>
+<img src="https://img.shields.io/badge/CSS3-663399?style=for-the-badge&logo=css&logoColor=white"></img>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"></img>
 
 ## Featured Projects
 
