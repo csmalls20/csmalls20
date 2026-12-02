@@ -48,9 +48,8 @@ Built and configured an Active Directory environment using Windows Server 2025 a
 
 ## Certifications
 
-<img src="https://img.shields.io/badge/CEH-Certified%20Ethical%20Hacker-red?style=for-the-badge">
-
-<img src="https://img.shields.io/badge/CCT-Certified%20Cybersecurity%20Technician-blue?style=for-the-badge">
+<img src="https://img.shields.io/badge/CEH-Certified%20Ethical%20Hacker-red?style=for-the-badge"></img>
+<img src="https://img.shields.io/badge/CCT-Certified%20Cybersecurity%20Technician-blue?style=for-the-badge"></img>
 
 ## Connect With Me
 
